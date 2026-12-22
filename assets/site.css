@@ -582,3 +582,24 @@ h1 .serif,h2 .serif,.cta2 h2 .serif{padding:0 .1em .18em .02em;margin-right:-.06
 
 .hero-inner{padding-top:104px}.split.three{grid-template-columns:repeat(3,1fr)}.wsteps.four{grid-template-columns:repeat(4,1fr)}@media (max-width:980px){.wsteps.four{grid-template-columns:1fr 1fr}}@media (max-width:760px){.split.three,.wsteps.four{grid-template-columns:1fr}.split.three .panel{min-height:0;gap:26px}}
 .gfig{margin:28px 0 34px}.gfig img{width:100%;max-width:560px;height:auto;display:block;border-radius:14px}.gfig figcaption{color:var(--dim);font-size:14px;margin-top:10px;max-width:560px}
+/* Booking (Dec 21 2026): in-guide booking card, phone booking bar, /book/ form */
+.gbook{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin:44px 0;padding:28px 30px;border-radius:20px;border:1px solid rgba(47,139,255,.45);background:linear-gradient(135deg,rgba(47,139,255,.16),rgba(7,13,26,.75))}
+.gbook>div:first-child{flex:1 1 300px;min-width:0}
+.gbook h3{font-family:var(--display);font-size:22px;margin:10px 0 8px;color:#fff}
+.gbook p{color:var(--dim);font-size:15px;margin:0}
+.gbook-act{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.gbook-tel{color:#fff;font-weight:600;font-size:14px}
+.gbook-bar{display:none}
+@media (max-width:900px){.gbook{padding:24px 22px}.gbook-bar{display:flex;position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;justify-content:center;align-items:center;gap:10px;padding:15px 20px;border-radius:999px;background:var(--grad);color:#fff;font-weight:600;font-size:15px;box-shadow:0 18px 50px -12px rgba(0,0,0,.7)}body:has(.gbook-bar) footer{padding-bottom:90px}}
+.bookf{display:grid;gap:18px;min-width:0}
+.bookf label{display:grid;gap:8px;font-size:14px;font-weight:600;color:#fff}
+.bookf .opt{color:var(--dim);font-weight:400}
+.bookf input,.bookf select,.bookf textarea{width:100%;min-width:0;font:inherit;font-size:16px;font-weight:400;color:#fff;background:rgba(7,13,26,.7);border:1px solid var(--line);border-radius:12px;padding:13px 14px}
+.bookf select option{color:#03060c}
+.bookf input:focus,.bookf select:focus,.bookf textarea:focus{outline:2px solid var(--cyan);outline-offset:1px;border-color:transparent}
+.bookf .bk2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media (max-width:600px){.bookf .bk2{grid-template-columns:minmax(0,1fr)}}
+.bookf button{justify-self:start;border:0;cursor:pointer}
+.bk-err{color:#ff9b8a;font-size:15px;margin:0}
+.bk-note{color:var(--dim);font-size:15px;margin:0}.bk-note a{color:var(--cyan)}
+.prose .gbook a,.gbook a{text-decoration:none}.prose .gbook .gbook-tel{color:#fff}
